@@ -11,9 +11,8 @@ Our **develop** branch will be our main working branch, with individual feature 
 `git checkout anotherBranch` will switch you to `anotherBranch`.    
 `git commit --amend` use this to amend your previous commit if you forgot to add/stage certain files or want to modify your commit message (so first `git add` your forgotten files, then do `git commit --amend`.  
 ### Creating a new feature (branch)
-First make sure you have all your changes committed or stashed, and that you are on the develop branch:  
-`git checkout develop`  
-`git branch -b myFeature`  
+First make sure you have all your changes committed or stashed.  
+`git branch -b myFeature develop`  
 ### Committing/pushing your work
 While on your feature branch:  
 `git add filesToCommit`  
@@ -23,6 +22,8 @@ After fixing merge conflicts and re-staging and committing the changes like abov
 `git push origin myFeature`
 ### Pulling from a remote branch 
 This is when you are working with someone else on a feature.  
+`git checkout -b remoteBranch origin/remoteBranch`  
+Alternatively:
 `git fetch origin`  
 `git checkout remoteBranch`  
 
